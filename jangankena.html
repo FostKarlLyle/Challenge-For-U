@@ -86,9 +86,9 @@
                 <div id="scroll-container" class="blocktext scale0 abs">
                     <h1 id="teks4" class="quicksand"><b style='font-size: 20px;'>Yaahh kena Boom!! 💥😝</b><br><br>Karena kamu kena 💣 Bom,<br>Kamuu wajib kirim pap ke akuu<br>yaaa! 😆😋🩷<br><br>── ᯓᡣ𐭩<br><br><b>DITUNGGU SEKARANG JUGA OKEEEE?!!</b> 🫣💗</b></h1>
                 </div>
-                <div id="Tombol"><a id="By" onClick="fungsiWA()">💌 Balas</a></div>
+                <div id="Tombol"><a id="By" onClick="fungsiTelegram()">💌 Balas</a></div>
                 <!-- Pesan yang akan dikirim ke Whatsapp -->
-                <p id="pesanWA">Nih papnya!</p>
+                <p id="pesanTelegram">Nih papnya!</p>
                 <!-- Nomor WhatsApp kamu -->
                 <p id="nomorWA">62</p>
             </div>
@@ -99,5 +99,15 @@
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://htmlku.com/jangankena/script.js"></script>
+	 <script>
+  function fungsiTelegram() {
+    const pesan = encodeURIComponent(
+      document.getElementById("pesanTelegram").textContent
+    );
+    const username = "Access_By";
+
+    window.open(`https://t.me/${username}?text=${pesan}`, "_blank");
+  }
+  </script>
 </body>
 </html>
